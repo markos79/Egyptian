@@ -1,0 +1,6 @@
+{
+  "name": "Museum 3D Artifact Explorer",
+  "description": "An interactive museum exhibit featuring a 3D model viewer with historical interpretations and material details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
